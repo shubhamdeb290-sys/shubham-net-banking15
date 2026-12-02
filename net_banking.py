@@ -127,7 +127,7 @@ if "logged_in" not in st.session_state:
     st.session_state.username = ""
 
 # --- Main Application UI ---
-st.title("🏦 Digital NetBanking Portal")
+st.title("🏦 Shubham Bank NetBanking Portal")
 
 # ================= LOGGED OUT VIEW (LOGIN & REGISTER) =================
 if not st.session_state.logged_in:
